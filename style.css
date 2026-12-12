@@ -33,3 +33,35 @@ li:hover {
 /* ფასი: მუქი ყავისფერი და მსხვილი */
 .price {
     color:
+
+    /* ===== დესერტების სექცია: გამორჩეული სტილი ===== */
+    #desserts {
+        max-width: 640px;
+        margin: 40px auto;
+        padding: 25px 30px;
+        background: linear-gradient(135deg, #fff0f5 0%, #ffe4ec 100%);
+        /* ღია ვარდისფერი ფონი */
+        border: 2px dashed #e75480;
+        /* ვარდისფერი წყვეტილი ჩარჩო */
+        border-radius: 16px;
+        box-shadow: 0 6px 18px rgba(231, 84, 128, 0.15);
+    }
+
+    #desserts h2 {
+        color: #c2185b;
+        text-align: center;
+        border-bottom: none;
+    }
+
+    #desserts h2::before {
+        content: "🍰 ";
+    }
+
+    #desserts li {
+        border-left-color: #e75480;
+        /* ვარდისფერი ზოლი ყავისფერის ნაცვლად */
+    }
+
+    #desserts .price {
+        color: #c2185b;
+    }
