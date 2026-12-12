@@ -1,6 +1,90 @@
-/* ===== მენიუს სია: კერძები და სასმელები ===== */
+/* =========================================================
+   1. ზოგადი სტილები
+   ფერების პალიტრა, ფონი, შრიფტი, სათაურები
+   ========================================================= */
+:root {
+    --main-color: #8b4513;
+    /* ყავისფერი */
+    --accent-color: #d4a373;
+    /* ოქროსფერი */
+    --bg-color: #fdf6ec;
+    /* კრემისფერი ფონი */
+    --text-color: #3e2723;
+    /* მუქი ტექსტი */
+}
 
-/* სია წერტილების გარეშე, ცენტრში */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: "Sylfaen", "Segoe UI", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+h1 {
+    color: var(--main-color);
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: var(--main-color);
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+
+/* =========================================================
+   2. სპეციალური შეთავაზების ბანერი
+   ========================================================= */
+.promo-banner {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    padding: 16px 24px;
+    background: linear-gradient(90deg, #ff512f 0%, #f09819 100%);
+    color: #ffffff;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(255, 81, 47, 0.35);
+    animation: pulse 2s infinite;
+    /* მსუბუქი „სუნთქვა“ */
+}
+
+.promo-banner strong {
+    color: #fff3b0;
+    /* მთავარი სიტყვების გამოსაყოფად */
+    font-size: 1.3rem;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+}
+
+
+/* =========================================================
+   3. კერძები და სასმელები
+   მენიუს სიები ბარათების სახით
+   ========================================================= */
 ul {
     list-style: none;
     padding: 0;
@@ -8,11 +92,9 @@ ul {
     margin: 0 auto 30px;
 }
 
-/* თითოეული პუნქტი თეთრი ბარათის სახით */
 li {
     display: flex;
     justify-content: space-between;
-    /* სახელი მარცხნივ, ფასი მარჯვნივ */
     align-items: center;
     background-color: #ffffff;
     padding: 14px 20px;
@@ -24,82 +106,66 @@ li {
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
-/* მაუსის მიტანისას ოდნავ აიწევს */
 li:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 16px rgba(139, 69, 19, 0.18);
 }
 
-/* ფასი: მუქი ყავისფერი და მსხვილი */
 .price {
-    color:
+    color: var(--main-color);
+    font-weight: bold;
+}
 
-    /* ===== დესერტების სექცია: გამორჩეული სტილი ===== */
-    #desserts {
-        max-width: 640px;
-        margin: 40px auto;
-        padding: 25px 30px;
-        background: linear-gradient(135deg, #fff0f5 0%, #ffe4ec 100%);
-        /* ღია ვარდისფერი ფონი */
-        border: 2px dashed #e75480;
-        /* ვარდისფერი წყვეტილი ჩარჩო */
-        border-radius: 16px;
-        box-shadow: 0 6px 18px rgba(231, 84, 128, 0.15);
-    }
 
-    #desserts h2 {
-        color: #c2185b;
-        text-align: center;
-        border-bottom: none;
-    }
+/* =========================================================
+   4. დესერტები
+   გამორჩეული ვარდისფერი სექცია
+   ========================================================= */
+#desserts {
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 25px 30px;
+    background: linear-gradient(135deg, #fff0f5 0%, #ffe4ec 100%);
+    border: 2px dashed #e75480;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(231, 84, 128, 0.15);
+}
 
-    #desserts h2::before {
-        content: "🍰 ";
-    }
+#desserts h2 {
+    color: #c2185b;
+}
 
-    #desserts li {
-        border-left-color: #e75480;
-        /* ვარდისფერი ზოლი ყავისფერის ნაცვლად */
-    }
+#desserts h2::before {
+    content: "🍰 ";
+}
 
-    #desserts .price {
-        color: #c2185b;
-    }
+#desserts li {
+    border-left-color: #e75480;
+}
 
-    /* ===== სპეციალური შეთავაზების ბანერი ===== */
-    .promo-banner {
-        max-width: 700px;
-        margin: 0 auto 30px;
-        padding: 16px 24px;
-        background: linear-gradient(90deg, #ff512f 0%, #f09819 100%);
-        /* მკვეთრი წითელ-ნარინჯისფერი */
-        color: #ffffff;
-        text-align: center;
-        font-size: 1.2rem;
-        font-weight: bold;
-        letter-spacing: 0.5px;
-        text-transform: uppercase;
-        border-radius: 12px;
-        box-shadow: 0 6px 18px rgba(255, 81, 47, 0.35);
-        animation: pulse 2s infinite;
-        /* ყურადღების მისაქცევად ოდნავ „სუნთქავს“ */
-    }
+#desserts .price {
+    color: #c2185b;
+}
 
-    .promo-banner strong {
-        color: #fff3b0;
-        /* ღია ყვითელი: მთავარი სიტყვების გამოსაყოფად */
-        font-size: 1.3rem;
-    }
 
-    /* მსუბუქი პულსაციის ანიმაცია */
-    @keyframes pulse {
+/* =========================================================
+   5. Footer
+   საკონტაქტო ინფორმაცია
+   ========================================================= */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    border-top: 2px solid var(--accent-color);
+    font-size: 0.95rem;
+}
 
-        0%,
-        100% {
-            transform: scale(1);
-        }
+footer a {
+    color: var(--main-color);
+    font-weight: bold;
+    text-decoration: none;
+}
 
-        50% {
-            transform: scale(1.03);
-        }
-    }
+footer a:hover {
+    text-decoration: underline;
+}
