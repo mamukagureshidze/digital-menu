@@ -1,60 +1,35 @@
-/* 1. ფერების პალიტრა (CSS ცვლადები) */
-:root {
-    --main-color: #8b4513;
-    /* ყავისფერი */
-    --accent-color: #d4a373;
-    /* ოქროსფერი */
-    --bg-color: #fdf6ec;
-    /* კრემისფერი ფონი */
-    --text-color: #3e2723;
-    /* მუქი ტექსტი */
-}
+/* ===== მენიუს სია: კერძები და სასმელები ===== */
 
-/* 2. ფონის ფერი და შრიფტი */
-body {
-    background-color: var(--bg-color);
-    color: var(--text-color);
-    font-family: "Sylfaen", "Segoe UI", sans-serif;
-    font-size: 18px;
-    line-height: 1.6;
-    margin: 0;
-    padding: 30px 20px;
-}
-
-/* 3. მთავარი სათაურის სტილი და ცენტრირება */
-h1 {
-    color: var(--main-color);
-    text-align: center;
-    font-size: 2.5rem;
-    margin-bottom: 10px;
-}
-
-/* 4. სათაურის ქვეშ დეკორატიული ხაზი */
-h1::after {
-    content: "";
-    display: block;
-    width: 80px;
-    height: 3px;
-    margin: 10px auto 0;
-    background-color: var(--accent-color);
-}
-
-/* 5. ქვესათაურები (კატეგორიები: კერძები, სასმელები...) */
-h2 {
-    color: var(--main-color);
-    border-bottom: 2px solid var(--accent-color);
-    padding-bottom: 5px;
-}
-
-/* 6. ტექსტის ცენტრირება */
-p {
-    text-align: center;
+/* სია წერტილების გარეშე, ცენტრში */
+ul {
+    list-style: none;
+    padding: 0;
     max-width: 600px;
-    margin: 0 auto 20px;
+    margin: 0 auto 30px;
 }
 
-/* 7. გვერდის შიგთავსის ცენტრში მოთავსება */
-main {
-    max-width: 700px;
-    margin: 0 auto;
+/* თითოეული პუნქტი თეთრი ბარათის სახით */
+li {
+    display: flex;
+    justify-content: space-between;
+    /* სახელი მარცხნივ, ფასი მარჯვნივ */
+    align-items: center;
+    background-color: #ffffff;
+    padding: 14px 20px;
+    margin-bottom: 12px;
+    border-left: 4px solid var(--accent-color);
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(139, 69, 19, 0.1);
+    font-size: 1.1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
+
+/* მაუსის მიტანისას ოდნავ აიწევს */
+li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(139, 69, 19, 0.18);
+}
+
+/* ფასი: მუქი ყავისფერი და მსხვილი */
+.price {
+    color:
