@@ -33,3 +33,73 @@ li:hover {
 /* ფასი: მუქი ყავისფერი და მსხვილი */
 .price {
     color:
+
+    /* ===== დესერტების სექცია: გამორჩეული სტილი ===== */
+    #desserts {
+        max-width: 640px;
+        margin: 40px auto;
+        padding: 25px 30px;
+        background: linear-gradient(135deg, #fff0f5 0%, #ffe4ec 100%);
+        /* ღია ვარდისფერი ფონი */
+        border: 2px dashed #e75480;
+        /* ვარდისფერი წყვეტილი ჩარჩო */
+        border-radius: 16px;
+        box-shadow: 0 6px 18px rgba(231, 84, 128, 0.15);
+    }
+
+    #desserts h2 {
+        color: #c2185b;
+        text-align: center;
+        border-bottom: none;
+    }
+
+    #desserts h2::before {
+        content: "🍰 ";
+    }
+
+    #desserts li {
+        border-left-color: #e75480;
+        /* ვარდისფერი ზოლი ყავისფერის ნაცვლად */
+    }
+
+    #desserts .price {
+        color: #c2185b;
+    }
+
+    /* ===== სპეციალური შეთავაზების ბანერი ===== */
+    .promo-banner {
+        max-width: 700px;
+        margin: 0 auto 30px;
+        padding: 16px 24px;
+        background: linear-gradient(90deg, #ff512f 0%, #f09819 100%);
+        /* მკვეთრი წითელ-ნარინჯისფერი */
+        color: #ffffff;
+        text-align: center;
+        font-size: 1.2rem;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(255, 81, 47, 0.35);
+        animation: pulse 2s infinite;
+        /* ყურადღების მისაქცევად ოდნავ „სუნთქავს“ */
+    }
+
+    .promo-banner strong {
+        color: #fff3b0;
+        /* ღია ყვითელი: მთავარი სიტყვების გამოსაყოფად */
+        font-size: 1.3rem;
+    }
+
+    /* მსუბუქი პულსაციის ანიმაცია */
+    @keyframes pulse {
+
+        0%,
+        100% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.03);
+        }
+    }
